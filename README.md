@@ -4,6 +4,8 @@ Analyzed Premier League match data from 2000 to 2025 to compare Man City's home 
 
 **Tools:** Excel, PivotTable, PivotChart
 
+![Man City Excel Dashboard](Mancity-dashboard.png)
+
 ## Key findings
 - City won 293 of 450 home games, but only 207 of 450 away games.
 - Best scoring season: 2017/18, with 106 goals.
